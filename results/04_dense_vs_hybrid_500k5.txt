@@ -1,0 +1,143 @@
+
+Running evaluation of config A (dense, chunk=500, overlap=50, k=5)...
+    question_id  tool_accuracy  ...  faithfulness  latency_sec
+0             0              1  ...             5         4.10
+1             1              1  ...             5         2.99
+2             2              1  ...             5         3.38
+3             3              1  ...             2         2.46
+4             4              1  ...             5         3.32
+5             5              1  ...             4         3.19
+6             6              1  ...             5         3.79
+7             7              1  ...             4         3.03
+8             8              1  ...             5         3.87
+9             9              1  ...             5         2.12
+10           10              1  ...             3         3.99
+11           11              1  ...             3         6.04
+12           12              1  ...             5         2.82
+13           13              1  ...             5         2.50
+14           14              0  ...             2         1.49
+15           15              1  ...             5         1.89
+16           16              1  ...             4         2.63
+17           17              1  ...             3         2.61
+18           18              1  ...             5         2.93
+19           19              1  ...             5         2.52
+20           20              1  ...             5         2.35
+21           21              1  ...             5         2.36
+22           22              1  ...             5         2.26
+23           23              1  ...             3         3.01
+24           24              1  ...             5         2.88
+25           25              1  ...             5         1.91
+26           26              1  ...             5         2.93
+27           27              1  ...             5         2.36
+28           28              1  ...             5         3.71
+29           29              1  ...             5         1.92
+30           30              1  ...             4         1.94
+31           31              1  ...             5         2.85
+32           32              1  ...             5         1.78
+33           33              1  ...             5         2.08
+34           34              1  ...             4         5.51
+35           35              1  ...             4         6.52
+36           36              1  ...             5         7.54
+37           37              1  ...             4         5.95
+38           38              1  ...             5         3.53
+39           39              1  ...             5         1.87
+40           40              1  ...             3         2.51
+41           41              1  ...             5         1.74
+42           42              1  ...             3         3.29
+43           43              1  ...             5         2.15
+44           44              1  ...             5         1.94
+45           45              1  ...             5         2.05
+46           46              1  ...             2         2.36
+47           47              1  ...             1         1.86
+48           48              1  ...             5         1.52
+
+[49 rows x 7 columns]
+
+Running evaluation of config B (hybrid, chunk=500, overlap=50, k=5)...
+    question_id  tool_accuracy  ...  faithfulness  latency_sec
+0             0              1  ...             5         2.57
+1             1              1  ...             5         2.56
+2             2              1  ...             5         3.27
+3             3              1  ...             5         2.93
+4             4              1  ...             5         2.64
+5             5              1  ...             5         2.97
+6             6              1  ...             5         2.97
+7             7              1  ...             4         2.58
+8             8              1  ...             5         4.03
+9             9              1  ...             5         2.25
+10           10              1  ...             5         2.17
+11           11              1  ...             4         4.82
+12           12              1  ...             5         3.18
+13           13              1  ...             5         2.44
+14           14              0  ...             2         1.62
+15           15              1  ...             5         2.09
+16           16              1  ...             4         2.75
+17           17              1  ...             5         3.19
+18           18              1  ...             5         3.30
+19           19              1  ...             5         2.69
+20           20              1  ...             5         2.10
+21           21              1  ...             5         2.35
+22           22              1  ...             5         3.38
+23           23              1  ...             3         3.31
+24           24              1  ...             5         2.97
+25           25              1  ...             5         2.39
+26           26              1  ...             5         3.14
+27           27              1  ...             5         2.59
+28           28              1  ...             5         2.68
+29           29              1  ...             5         2.14
+30           30              1  ...             4         2.54
+31           31              1  ...             5         1.96
+32           32              1  ...             5         1.96
+33           33              1  ...             5         2.06
+34           34              1  ...             3         4.31
+35           35              1  ...             5         7.09
+36           36              1  ...             5         7.77
+37           37              1  ...             4         6.88
+38           38              1  ...             5         3.54
+39           39              1  ...             5         2.21
+40           40              1  ...             1         2.20
+41           41              1  ...             5         2.14
+42           42              1  ...             4         2.98
+43           43              1  ...             4         2.17
+44           44              1  ...             5         1.93
+45           45              1  ...             5         1.74
+46           46              1  ...             3         2.34
+47           47              1  ...             1         2.12
+48           48              1  ...             4         1.54
+
+[49 rows x 7 columns]
+
+— Statistical comparison on metric 'retrieval_recall' (36 questions) —
+Mean Config A (A: dense, chunk=500, overlap=50, k=5): 0.58
+Mean Config B (B: hybrid, chunk=500, overlap=50, k=5): 0.76
+Difference (B - A): +0.18 | 95% bootstrap CI: [+0.06, +0.30]
+Questions where B is better / worse: 10 / 1
+Wilcoxon p-value: 0.0095
+
+— Statistical comparison on metric 'context_recall' (36 questions) —
+Mean Config A (A: dense, chunk=500, overlap=50, k=5): 0.57
+Mean Config B (B: hybrid, chunk=500, overlap=50, k=5): 0.77
+Difference (B - A): +0.20 | 95% bootstrap CI: [+0.09, +0.33]
+Questions where B is better / worse: 10 / 0
+Wilcoxon p-value: 0.0042
+
+— Statistical comparison on metric 'correctness' (49 questions) —
+Mean Config A (A: dense, chunk=500, overlap=50, k=5): 4.14
+Mean Config B (B: hybrid, chunk=500, overlap=50, k=5): 4.35
+Difference (B - A): +0.20 | 95% bootstrap CI: [-0.04, +0.47]
+Questions where B is better / worse: 11 / 6
+Wilcoxon p-value: 0.1384
+
+— Statistical comparison on metric 'faithfulness' (49 questions) —
+Mean Config A (A: dense, chunk=500, overlap=50, k=5): 4.35
+Mean Config B (B: hybrid, chunk=500, overlap=50, k=5): 4.49
+Difference (B - A): +0.14 | 95% bootstrap CI: [-0.06, +0.37]
+Questions where B is better / worse: 8 / 4
+Wilcoxon p-value: 0.2079
+
+— Statistical comparison on metric 'tool_accuracy' (49 questions) —
+Mean Config A (A: dense, chunk=500, overlap=50, k=5): 0.98
+Mean Config B (B: hybrid, chunk=500, overlap=50, k=5): 0.98
+Difference (B - A): +0.00 | 95% bootstrap CI: [+0.00, +0.00]
+Questions where B is better / worse: 0 / 0
+Wilcoxon p-value: 1.0000

@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Fresh eval outputs land here first; copy the ones worth keeping under a clear name
+results/eval_details_*.csv
